@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://enekesa582-create.github.io/selrick-butchery/sitemap.xml
